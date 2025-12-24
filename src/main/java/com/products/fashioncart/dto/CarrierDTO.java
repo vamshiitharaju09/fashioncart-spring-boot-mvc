@@ -1,0 +1,41 @@
+package com.products.fashioncart.dto;
+
+public class CarrierDTO {
+	private String name;
+	private long mobileno;
+	private String mail;
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public long getMobileno() {
+		return mobileno;
+	}
+	public void setMobileno(long mobileno) {
+		this.mobileno = mobileno;
+	}
+	public String getMail() {
+		return mail;
+	}
+	public void setMail(String mail) {
+		this.mail = mail;
+	}
+	public CarrierDTO(String name, long mobileno, String mail) {
+		super();
+		this.name = name;
+		this.mobileno = mobileno;
+		this.mail = mail;
+	}
+	public CarrierDTO() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	@Override
+	public String toString() {
+		return "CarrierDTO [name=" + name + ", mobileno=" + mobileno + ", mail=" + mail + "]";
+	}
+	
+	
+}
